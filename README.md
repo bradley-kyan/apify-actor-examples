@@ -1,12 +1,12 @@
 # Apify actor examples
 
-Small Python and JavaScript examples that call the scrapers I build and maintain on [Apify Store](https://apify.com/hbki). Each one runs an actor through Apify's API, waits for it, and does something simple with the rows: a CSV file, a sorted list, a count per company.
+These are small Python and JavaScript examples for the scrapers that I build and maintain on [Apify Store](https://apify.com/hbki). Each example runs one actor through Apify's API, waits for it to finish and then does something simple with the rows, such as saving a CSV file or sorting a list.
 
-They are starting points to copy from. The actors themselves have more inputs than these examples use, and each actor's page lists all of them with examples.
+I wrote them as starting points to copy from, since the actors have more inputs than the examples use. Each actor's page lists all of its inputs, with more examples.
 
 ## What you need
 
-- An Apify account. The free plan is enough for every example here.
+- An Apify account. The free plan should be enough for every example here.
 - Your API token, from Apify Console under Settings > API & Integrations, in the `APIFY_TOKEN` environment variable.
 - Python 3.10 or newer, or Node.js 20 or newer.
 
@@ -45,9 +45,11 @@ node seek-jobs.mjs > jobs.jsonl
 
 ## What a run costs
 
-The actors charge per result saved, plus a small fee per run start. Every example sets a low **Maximum results** (50 to 200), so a run costs between 2 and 15 cents at the Free plan prices, which the free plan's $5 of monthly usage covers. The helper in `common.py` and `common.mjs` also sets a spending limit of $1 on each run, so a changed input can't cost more than that. Raise it if you raise the results.
+The actors charge per result saved, plus a small fee per run start. Every example sets a low **Maximum results** (50 to 200), so a run should cost between 2 and 15 cents at the Free plan prices, which the free plan's $5 of monthly usage covers.
 
-The current price of each actor is on its page.
+Also, the helper in `common.py` and `common.mjs` sets a spending limit of $1 on each run, so that a changed input can't cost more than that. Raise the limit if you raise the results.
+
+Prices can change, and the current price of each actor is on its page.
 
 ## All the actors
 
@@ -91,8 +93,8 @@ Government tenders:
 
 ## Notes
 
-The actors read public, logged-out pages and APIs only, and they don't collect people's names, emails or phone numbers. I'm not affiliated with any of the sites they read.
+The actors only read public, logged-out pages and APIs, and they don't collect people's names, emails or phone numbers. I'm not affiliated with any of the sites that they read.
 
-If an example or an actor doesn't work, open an issue here or on the actor's Issues tab on Apify.
+I checked every input and field in these examples against the actors' schemas, but I have not run all of them end to end yet. If an example or an actor doesn't work, please open an issue here or on the actor's Issues tab on Apify.
 
-The examples are MIT licensed. The actors' own source code is not in this repo.
+The examples are MIT licensed. The source code of the actors is not in this repo.
