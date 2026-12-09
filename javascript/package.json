@@ -1,0 +1,8 @@
+{
+    "name": "apify-actor-examples",
+    "private": true,
+    "type": "module",
+    "dependencies": {
+        "apify-client": "^3.0.0"
+    }
+}
